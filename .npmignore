@@ -1,8 +1,0 @@
-.vscode
-.idea
-.turbo
-node_modules
-package-lock.json
-yarn.lock
-temp
-*.log
